@@ -1,0 +1,458 @@
+{
+  "brand": {
+    "name": "KK Multi Services",
+    "shortName": "KK Multi Services Pune",
+    "sourceUrl": "https://kkmultiservicespune.in/",
+    "tagline": "We Repair All Major Home Appliances",
+    "description": "From your kitchen to your laundry room, our expert technicians are equipped to keep your home running smoothly with fast, reliable, and affordable repair solutions.",
+    "phone": "+91 78230 38645",
+    "phoneHref": "tel:+917823038645",
+    "whatsappHref": "https://wa.me/917823038645",
+    "email": "support@kkmulti.com",
+    "address": "Unit 04, Heavenly Homes, Next To Cummins India and IRIS High Street, Balewadi, Pune - 411045, Maharashtra, India.",
+    "shortAddress": "Unit 04, Next To Cummins India & IRIS High Street, Balewadi, Pune - 411045",
+    "warranty": "90-Day Spare Parts Warranty",
+    "arrivalPromise": "90-Minute Doorstep Arrival",
+    "familiesServed": "15,000+",
+    "experienceYears": "10+",
+    "availability": "24/7 Emergency Service"
+  },
+  "heroHighlights": [
+    {
+      "title": "All Major Home Appliances Repair",
+      "subtitle": "Fast, reliable, and affordable doorstep repair solutions across Pune & PCMC."
+    },
+    {
+      "title": "Expert Cassette AC Repair & Service",
+      "subtitle": "Specialized Cassette AC installation, jet-pump deep cleaning, gas charging, and master diagnostics for luxury homes & commercial spaces."
+    },
+    {
+      "title": "Advanced HVAC Systems & Maintenance",
+      "subtitle": "Comprehensive central HVAC repair, duct maintenance, compressor overhauling, and reliable annual maintenance contracts (AMC)."
+    },
+    {
+      "title": "VRV & VRF AC Sales & Solutions",
+      "subtitle": "Certified VRV and VRF inverter multi-split repair, gas leakage detection, electronic expansion valve, and PCB board servicing."
+    }
+  ],
+  "services": [
+    {
+      "slug": "split-ac-repair-services.html",
+      "category": "Residential Appliances",
+      "name": "Split AC Repair, Installation & Jet Wash",
+      "shortTitle": "Air Conditioner",
+      "summary": "Split AC repair, installation, PCB fix & jet wash across Pune.",
+      "catalogSummary": "Complete split AC maintenance: 2500-PSI foam jet wash, indoor water leak fix, PCB repair, refrigerant gas refill (R32 / R410A), and precision wall mounting.",
+      "heroDescription": "Looking for expert Split AC repair, deep foam jet wash servicing, or precision installation in Pune? KK Multi Services delivers certified doorstep technicians with calibrated digital tools, OEM spare parts, and transparent upfront pricing.",
+      "issues": [
+        "AC blowing warm air or slow cooling",
+        "Water dripping from indoor split unit",
+        "Gas leakage & refrigerant top-up (R32 / R410A)",
+        "Inverter compressor tripping or PCB error codes",
+        "Foul odor, choked cooling coils, or dirty blower"
+      ],
+      "subServices": [
+        { "title": "Split AC Foam Jet Deep Servicing", "desc": "High-pressure jet pump cleaning of cooling coils, blower wheel, drain tray, and outdoor condenser fins for 2x faster cooling." },
+        { "title": "Split AC Gas Charging & Leak Fix", "desc": "Nitrogen pressure leak detection, brazing/soldering of copper pipes, vacuuming, and pure R32/R410A refrigerant gas charging." },
+        { "title": "Precision Split AC Installation", "desc": "Vibration-free bracket mounting, core wall hole drilling, high-grade copper pipe flaring, and electric cable connectivity." },
+        { "title": "PCB Circuit Board Diagnostics", "desc": "Repairing inverter motherboard sensor faults, communication errors, and power supply relay defects on component level." },
+        { "title": "Blower Motor & Fan Blade Replacement", "desc": "Fixing indoor squeaking noise, vibration, and low airflow with original brand blower wheels and quiet bearings." },
+        { "title": "Safe Split AC Uninstallation", "desc": "Pumping down existing gas safely to avoid refrigerant loss, delicate dismounting, and careful packing for home shifting." }
+      ],
+      "troubleshooting": [
+        { "problem": "Split AC blowing room-temperature air (No Cooling)", "solution": "We test compressor capacitor, check refrigerant pressure with digital gauges, and recharge gas if leakage is found." },
+        { "problem": "Water leaking inside the bedroom from indoor unit", "solution": "We unclog the condensed drain pipe using pressure flushes and balance the indoor unit leveling tray." },
+        { "problem": "Foul musty odor or dusty airflow", "solution": "Deep anti-bacterial jet wash cleaning with AC service jacket to flush out mold, slime, and fungus buildup." },
+        { "problem": "Inverter AC blinking timer light / error code (E1, E6, etc.)", "solution": "Our technician runs OBD diagnostic scan on the inverter PCB, checks thermistor resistance, and replaces damaged sensors." }
+      ]
+    },
+    {
+      "slug": "refrigerator-and-freezer-repair-services.html",
+      "category": "Residential Appliances",
+      "name": "Refrigerator & Freezer Repair",
+      "shortTitle": "Refrigerator",
+      "summary": "Single door, double door & side-by-side freezer cooling solutions.",
+      "catalogSummary": "Expert solutions for single door, double door, frost-free, and side-by-side inverter refrigerators.",
+      "heroDescription": "Reliable doorstep refrigerator and deep freezer repair services across Pune. From inverter linear compressor failures, low cooling, gas leaks, to defrost timer and thermostat problems, our certified technicians solve issues in the first visit.",
+      "issues": [
+        "Refrigerator not cooling or freezer over-freezing",
+        "Compressor not turning on or clicking noise",
+        "Gas leakage & capillary choke repair",
+        "Water pooling inside vegetable tray or bottom",
+        "Thermostat, timer, and bi-metal sensor faults"
+      ],
+      "subServices": [
+        { "title": "Inverter Linear Compressor Repair", "desc": "Expert diagnosis of compressor starting relays, overload protectors (OLP), inverter driver PCB boards, and motor winding test." },
+        { "title": "Refrigerator Gas Charging (R600a / R134a)", "desc": "Finding internal hairline pinhole leaks, nitrogen flushes, capillary tube de-choking, filter drier replacement, and precise gas charging." },
+        { "title": "Defrost Timer, Heater & Bi-metal Sensor Fix", "desc": "Resolving excess ice buildup in the freezer while the lower compartment stays warm due to broken defrost heating elements." },
+        { "title": "Thermostat & Temperature Control Replacement", "desc": "Calibrating mechanical thermostats and digital NTC temperature sensors to maintain correct 2°C to 4°C food preservation cooling." },
+        { "title": "Door Magnetic Gasket Seal Replacement", "desc": "Replacing warped, cracked, or loose door rubber magnetic beading to prevent cold air leakage and eliminate moisture condensation." },
+        { "title": "Deep Freezer & Commercial Chiller Care", "desc": "Commercial chest freezers, visi-coolers, pastry cabinets, and under-counter cold storage repair for Pune food businesses." }
+      ],
+      "troubleshooting": [
+        { "problem": "Freezer is freezing ice, but lower fridge compartment is warm", "solution": "We test the defrost bi-metal thermostat, replace the burnt defrost glass heater, and unclog the frozen air damper." },
+        { "problem": "Fridge stopped cooling completely; compressor making clicking sound", "solution": "Replacing faulty PTC relay / capacitor or troubleshooting the inverter compressor driver circuit." },
+        { "problem": "Water pooling underneath the vegetable crisper box", "solution": "Clearing the condensed drain hole and flushing the drain pipe leading to the rear evaporation pan." },
+        { "problem": "Refrigerator body getting excessively hot on the sides", "solution": "Cleaning the choked condenser coil at the bottom and checking the outdoor condenser cooling fan motor." }
+      ]
+    },
+    {
+      "slug": "washing-machine-repair-and-service.html",
+      "category": "Residential Appliances",
+      "name": "Washing Machine Repair & Service",
+      "shortTitle": "Washing Machine",
+      "summary": "Front load, top load & inverter washer drum, motor & error repairs.",
+      "catalogSummary": "Comprehensive repair for front-load, top-load, and semi-automatic washing machines of all leading brands.",
+      "heroDescription": "Doorstep washing machine repair for front-load, top-load, semi-automatic, and direct-drive inverter washers across Pune & PCMC with genuine OEM parts.",
+      "issues": [
+        "Machine drum not spinning or rotating",
+        "Excessive vibration, shaking, or loud noise",
+        "Water draining issue or E2 / OE error code",
+        "Door lock jammed or door gasket torn",
+        "Motor, belt, and motherboard PCB failure"
+      ],
+      "subServices": [
+        { "title": "Front Load & Top Load Drum Repair", "desc": "Fixing drum bearings, spider shaft, shock absorbers, and balance rings to eliminate heavy spinning noise." },
+        { "title": "Drain Pump & Inlet Valve Service", "desc": "Clearing coin-trap blockages, replacing jammed drain pumps, and fixing water inlet solenoid valves." },
+        { "title": "Direct Drive Motor & Belt Replacement", "desc": "Servicing DD inverter motors, carbon brushes, drive belts, and clutch assemblies." },
+        { "title": "PCB Control Board & Error Code Fix", "desc": "Troubleshooting OE, UE, DE, LE, E2 error codes and water-damaged electronic display boards." },
+        { "title": "Door Lock & Rubber Gasket Replacement", "desc": "Replacing jammed door interlock switches and torn rubber bellows causing front-door water leaks." },
+        { "title": "Full Descaling & Tub Deep Cleaning", "desc": "Removing detergent sludge and hard-water scale from inner stainless steel wash tubs." }
+      ],
+      "troubleshooting": [
+        { "problem": "Machine drum not spinning or rotating", "solution": "We inspect the drive belt, carbon brushes, lid switch, and motor windings for faults." },
+        { "problem": "Excessive vibration or loud banging during spin cycle", "solution": "We replace worn drum damper shock absorbers, suspension rods, and re-level the machine feet." },
+        { "problem": "Water not draining (OE / E2 error)", "solution": "Cleaning blocked coin traps, flushing the drain hose, and testing/replacing the drain pump motor." },
+        { "problem": "Front-load door jammed after wash cycle", "solution": "Safely releasing emergency drain, testing PTC door lock actuator, and replacing faulty door switches." }
+      ]
+    },
+    {
+      "slug": "microwave-oven-repair-and-service.html",
+      "category": "Residential Appliances",
+      "name": "Microwave Oven Repair",
+      "shortTitle": "Microwave",
+      "summary": "Convection, grill & solo heating fixes, magnetron & panel repair.",
+      "catalogSummary": "Safe and certified diagnosis for solo, grill, and convection microwaves. Magnetron and touch-panel replacement.",
+      "heroDescription": "Fast and certified microwave oven repair services across Pune & PCMC. We fix not-heating issues, sparking inside cavity, touch membrane keypad failure, and turntable motor faults with 100% genuine replacement components.",
+      "issues": [
+        "Microwave runs but food doesn't heat",
+        "Sparking inside heating chamber",
+        "Turntable glass plate not rotating",
+        "Touch keypad buttons unresponsive",
+        "Blown high-voltage fuse or diode failure"
+      ],
+      "subServices": [
+        { "title": "Magnetron Heating Tube Replacement", "desc": "Solving microwave not heating food despite timer running with high-frequency original OEM magnetron tubes." },
+        { "title": "High-Voltage Capacitor & Diode Repair", "desc": "Replacing shorted high-voltage 2100V capacitors, rectifying diodes, and internal protection fuses causing tripping." },
+        { "title": "Mica Waveguide Sheet & Cavity Descaling", "desc": "Stopping dangerous sparking inside the cooking chamber by replacing burnt mica plates and repainting cavity burns." },
+        { "title": "Touchpad Membrane & Keypad Fix", "desc": "Replacing non-responsive touch buttons, start button membrane failure, and digital display segment boards." },
+        { "title": "Turntable Glass Plate & Roller Motor Repair", "desc": "Replacing stripped synchronous turntable base drive motors, roller rings, and coupler hubs to ensure even cooking." },
+        { "title": "Door Interlock Micro-Switch Replacement", "desc": "Testing safety door primary and secondary micro-switches that cause main house MCB trips when opening the door." }
+      ],
+      "troubleshooting": [
+        { "problem": "Microwave runs normally, turntable spins, but food stays ice-cold", "solution": "Our technician safely tests high-voltage circuit, discharge capacitor, and replaces burnt magnetron heating vacuum tube." },
+        { "problem": "Loud buzzing noise with burning sparks visible on the right wall", "solution": "Removing carbonized mica waveguide sheet, cleaning the antenna guide chamber, and fitting a fresh heat-resistant shield." },
+        { "problem": "Touchpad buttons (Start, Stop, Timer) do not respond to finger taps", "solution": "Replacing the cracked or moisture-damaged tactile membrane ribbon cable with brand-original touch overlays." },
+        { "problem": "Microwave completely dead with no lights on the display", "solution": "Testing main ceramic surge fuse, high-limit thermal cut-off sensor, and primary power control transformer." }
+      ]
+    },
+    {
+      "slug": "geyser-and-water-heater-repairs-services.html",
+      "category": "Residential Appliances",
+      "name": "Geyser & Water Heater Service",
+      "shortTitle": "Geyser",
+      "summary": "Instant & storage water heater element replacement & leak fix.",
+      "catalogSummary": "Specialized maintenance for instant and storage electric geysers. Heating element descaling and thermostat replacement.",
+      "heroDescription": "Fast, safe, and dependable water heater and geyser repair services across Pune & PCMC. We fix water not heating, tank leakage, electrical shocks, thermostat tripping, and scale-choked heating coils with genuine OEM spares.",
+      "issues": [
+        "Water not heating or lukewarm temperature",
+        "Electric shock or MCB tripping when switched on",
+        "Water leaking from tank or safety valve",
+        "Heavy scale buildup on heating coil",
+        "Thermostat and thermal cutout replacement"
+      ],
+      "subServices": [
+        { "title": "Copper / Incoloy Heating Element Replacement", "desc": "Replacing burnt, short-circuited, or corroded 2KW / 3KW heavy-duty water immersion heating elements." },
+        { "title": "Thermostat & Thermal Cut-off Calibration", "desc": "Fixing overheating, boiling noises, and auto-cut failure by installing calibrated snap-action rod thermostats and safety thermal cut-outs." },
+        { "title": "Water Tank Leakage & Flange Gasket Seal", "desc": "Stopping dripping from bottom base cover by replacing high-temperature silicon flange ring gaskets and sealing pipe joints." },
+        { "title": "Hard Water Mineral Descaling & Anode Rod Fix", "desc": "Flushing out calcium and magnesium lime scales choking the inner tank and installing sacrificial magnesium anode rods to prevent tank rust." },
+        { "title": "Pressure Relief Safety Valve (PRV) Replacement", "desc": "Servicing multi-functional safety valves (MFV) to safely manage high water pressure in high-rise Pune apartment societies." },
+        { "title": "Electrical Shock & MCB Tripping Diagnosis", "desc": "Fixing dangerous current leakages through bathroom water pipes by replacing grounded heating coils and inspecting proper earthing." }
+      ],
+      "troubleshooting": [
+        { "problem": "Geyser power light turns ON, but water remains lukewarm or cold", "solution": "Our technician tests heating element resistance with a multimeter and replaces the burnt element." },
+        { "problem": "Switching on the geyser instantly trips the main house MCB / ELCB", "solution": "Identifying electric insulation breakdown inside the corroded coil and replacing it with safety-certified elements." },
+        { "problem": "Water continuously dripping from the bottom of the geyser", "solution": "Dismantling bottom cover, replacing degraded flange gasket, and tightening inlet/outlet braided pipe connections." },
+        { "problem": "Water overheating with steam venting out through relief pipe", "solution": "Replacing stuck thermostat contacts that fail to shut off power when reaching 65°C." }
+      ]
+    },
+    {
+      "slug": "vrv-and-vrf-commercial-ac-solutions.html",
+      "category": "Commercial HVAC",
+      "name": "VRV & VRF Commercial AC Solutions",
+      "shortTitle": "VRV & VRF Commercial AC",
+      "summary": "Multi-zone corporate cooling diagnostics, EEV & PCB repair.",
+      "catalogSummary": "Specialized servicing for Daikin VRV, Mitsubishi VRF, LG Multi V, and Blue Star systems. Centralized diagnostics, refnet joints, and multi-compressor staging.",
+      "heroDescription": "Expert diagnostic engineering and repair services for commercial VRV and VRF multi-split systems across corporate offices, hotels, hospitals, and luxury bungalows in Pune and PCMC.",
+      "issues": [
+        "Master-to-slave communication failure (Error E-codes)",
+        "Unequal cooling across indoor branch units",
+        "Inverter power module & IPM driver faults",
+        "Oil level imbalance & electronic expansion valve (EEV) choke",
+        "Refrigerant loss in long-run piping networks"
+      ],
+      "subServices": [
+        { "title": "VRV / VRF Inverter Motherboard Diagnostics", "desc": "Expert troubleshooting of high-voltage inverter power modules (IPM), noise filter boards, and multi-unit communication loops." },
+        { "title": "Electronic Expansion Valve (EEV) Servicing", "desc": "Inspection and replacement of stepper motor coils and jammed electronic expansion valves to restore correct refrigerant metering." },
+        { "title": "Nitrogen Pressure Leak Testing & Charging", "desc": "Multi-branch pipe pressure testing up to 450 PSI with dry nitrogen to pinpoint hidden leaks across copper refnet joints." },
+        { "title": "VRV Scroll Compressor Overhauling", "desc": "Testing oil return lines, crankcase heaters, high-pressure switches, and inverter scroll compressor replacement." },
+        { "title": "Preventive Corporate Maintenance (AMC)", "desc": "Comprehensive annual maintenance agreements ensuring peak seasonal cooling efficiency with zero office downtime." },
+        { "title": "System Commissioning & Airflow Balancing", "desc": "Address setting for indoor master/slave remotes, central touch controller integration, and static pressure optimization." }
+      ],
+      "troubleshooting": [
+        { "problem": "Communication error between indoor and outdoor master unit", "solution": "Our VRF engineer traces daisy-chain shielded signal wiring, checks terminating resistors, and resets master address PCB." },
+        { "problem": "Some indoor units cooling while others blow hot air", "solution": "Diagnosis of stuck Electronic Expansion Valves (EEV) and solenoid 4-way reversing valves across the branch circuit." },
+        { "problem": "High pressure or low pressure cut-off trips", "solution": "We test condenser fan speed control, clean heat exchanger matrix with chemical descalers, and check oil separator levels." },
+        { "problem": "Refrigerant shortage warning code on central controller", "solution": "High-pressure nitrogen leak test across the refnet joints, vacuuming below 500 microns, and weigh-scale R410A charging." }
+      ]
+    },
+    {
+      "slug": "cassette-ac-repair-and-4-way-servicing.html",
+      "category": "Commercial HVAC",
+      "name": "Cassette AC Repair & 4-Way Servicing",
+      "shortTitle": "Cassette AC 4-Way",
+      "summary": "Ceiling jet wash, drain pump repair & 4-way louver servicing.",
+      "catalogSummary": "Expert maintenance for 4-way ceiling cassette ACs in offices, commercial complexes, and luxury residences. Deep drain pump unclogging and sensor calibration.",
+      "heroDescription": "Professional ceiling Cassette AC repair, 4-way circular air jet servicing, built-in drain pump repair, and precision refrigerant charging across Pune & PCMC.",
+      "issues": [
+        "Ceiling water overflow due to lift-pump failure",
+        "Motorized swing louvres jammed or stuck",
+        "Indoor blower motor noise or reduced air throw",
+        "Infrared receiver panel & wireless remote failure",
+        "Heavy dust accumulation on hidden evaporator coil"
+      ],
+      "subServices": [
+        { "title": "4-Way Cassette Jet Foam Servicing", "desc": "Specialized hanging service jacket mounted to the ceiling for deep pressure washing of circular coils, drain pan, and turbo fan." },
+        { "title": "Internal Drain Pump & Float Sensor Repair", "desc": "Troubleshooting internal condensate lift pumps, float switches, and blocked ceiling drain lines to stop water overflow." },
+        { "title": "Swing Motor & Louver Repair", "desc": "Replacing independent 4-way swing step motors to restore even 360-degree air distribution across the room." },
+        { "title": "Refrigerant Gas Charging (R32 / R410A)", "desc": "Leakage detection in flare joints and piping, system vacuuming, and accurate digital scale refrigerant top-up." },
+        { "title": "Ceiling Mounting & Cassette Installation", "desc": "Threaded rod ceiling suspension, false ceiling grill alignment, insulated copper run, and electrical wiring." },
+        { "title": "Inverter PCB Diagnostics & Repair", "desc": "Diagnosing communication signal loss, power surge damage, and thermistor sensor failure on the main logic board." }
+      ],
+      "troubleshooting": [
+        { "problem": "Water dripping from ceiling panel or false ceiling edges", "solution": "We test the built-in condensate lift pump, clean the slime-clogged drain tray, and replace faulty float switches." },
+        { "problem": "Louver flaps not opening or getting stuck", "solution": "Replacement of broken plastic gear teeth and mini stepping motors for all 4 directional flaps." },
+        { "problem": "Low cooling or uneven airflow across directions", "solution": "Deep jet pump chemical cleaning to remove heavy dust choking the inner circular fin matrix." },
+        { "problem": "Beeping sound with blinking error LEDs on receiver panel", "solution": "OBD code diagnosis to determine sensor malfunction, high-pressure cut-off, or inverter board issues." }
+      ]
+    },
+    {
+      "slug": "central-hvac-plant-and-ductable-ac-systems.html",
+      "category": "Commercial HVAC",
+      "name": "Central HVAC Plant & Ductable AC Systems",
+      "shortTitle": "Central HVAC & Ductable",
+      "summary": "Chillers, AHU servicing, ductable AC & commercial plant AMCs.",
+      "catalogSummary": "Industrial HVAC plant maintenance, Air Handling Units (AHU), water/air-cooled chillers, cooling towers, and package ductable AC installations.",
+      "heroDescription": "Comprehensive repair, overhaul, and annual maintenance contracts for central chiller plants, Air Handling Units (AHU), and concealed ductable AC systems across manufacturing facilities, showrooms, and commercial complexes in Pune.",
+      "issues": [
+        "AHU blower belt wear, vibration, or bearing noise",
+        "Chiller high condenser pressure / low suction trip",
+        "Duct temperature variation & airflow imbalance",
+        "Cooling tower water scale & fan motor breakdown",
+        "BMS controller integration & thermostat faults"
+      ],
+      "subServices": [
+        { "title": "Ductable AC Compressor Repair & Gas Top-up", "desc": "Heavy-duty scroll and reciprocating compressor diagnostics, pressure switch replacement, and industrial refrigerant charging." },
+        { "title": "Air Handling Unit (AHU) Servicing", "desc": "Blower belt tensioning, bearing lubrication, coil descaling, filter replacement, and static pressure optimization." },
+        { "title": "Duct Leakage Testing & Airflow Balancing", "desc": "Anemometer velocity measurement, damper adjustment, and thermal acoustic insulation repair across GI/PI ducts." },
+        { "title": "Chiller Plant Maintenance & Descaling", "desc": "Condenser tube mechanical and chemical descaling, chilled water circulation pump checking, and cooling tower maintenance." },
+        { "title": "HVAC Control Panel & Thermostat Wiring", "desc": "Relay testing, contactor replacement, digital microprocessor thermostat calibration, and VFD drive troubleshooting." },
+        { "title": "Commercial HVAC Annual Maintenance (AMC)", "desc": "Comprehensive and non-comprehensive service agreements with guaranteed emergency breakdown response times." }
+      ],
+      "troubleshooting": [
+        { "problem": "Insufficient airflow reaching corner rooms or offices", "solution": "We re-balance volume control dampers (VCD), clean clogged supply air diffusers, and repair torn flexible duct runs." },
+        { "problem": "Loud squeaking or rattling noise from the ceiling AHU", "solution": "Replacement of worn-out blower shaft ball bearings and realignment of motor pulleys and V-belts." },
+        { "problem": "Water stains on office false ceiling tiles", "solution": "Insulating sweating copper suction headers and cleaning heavy sludge from the secondary drain collection tray." },
+        { "problem": "High power consumption and frequent compressor tripping", "solution": "Descaling fouled condenser tubes, verifying refrigerant sub-cooling, and replacing faulty thermal overload relays." }
+      ]
+    },
+    {
+      "slug": "general-air-conditioner-repair-and-servicing.html",
+      "category": "Residential Appliances",
+      "name": "General Air Conditioner Repair & Servicing",
+      "shortTitle": "General AC & Gas Refill",
+      "summary": "All-brands split & window AC repair, jet pump & gas refill.",
+      "catalogSummary": "Complete split & window AC repair, deep jet pump cleaning, gas refilling, and PCB motherboard troubleshooting.",
+      "heroDescription": "Affordable and reliable general AC repairs, seasonal preventive maintenance, chemical jet wash, and gas leak fixing for residential and commercial air conditioners across Pune & PCMC.",
+      "issues": [
+        "AC not cooling or slow cooling",
+        "Water leakage from indoor unit",
+        "Gas leak & refrigerant refill (R32 / R410A / R22)",
+        "Compressor tripping or loud humming noise",
+        "PCB / sensor replacement & error codes"
+      ],
+      "subServices": [
+        { "title": "Comprehensive General AC Servicing", "desc": "Complete filter cleaning, indoor cooling coil jet wash, condenser pressure rinse, drain line flushing, and operating test." },
+        { "title": "Gas Leakage Testing & Top-up", "desc": "Pressure testing joints, soldering copper cracks, vacuuming moisture, and accurate refrigerant gas charging." },
+        { "title": "Capacitor & Relay Replacement", "desc": "Quick replacement of weak or burnt dual run capacitors (36/45/50 MFD) to get stopped compressors running again." },
+        { "title": "Fan Motor & Bearing Repair", "desc": "Rectifying slow fan speeds, indoor rattling sounds, and outdoor condenser fan motor burnouts." },
+        { "title": "Thermostat & Remote Sensor Fix", "desc": "Calibrating temperature sensors, replacing remote receiver display PCBs, and solving auto-cut-off malfunctions." },
+        { "title": "General Safety & Electrical Check", "desc": "Testing earthing safety, MCB rating compliance, stabilizing power lines, and insulation of exposed copper pipes." }
+      ],
+      "troubleshooting": [
+        { "problem": "AC runs but does not cool the room effectively", "solution": "We clean choked cooling fins, inspect running amperage, and top up low refrigerant gas levels." },
+        { "problem": "Water leaking or overflowing inside the room", "solution": "Unclogging the condensed water drain tube and re-aligning the indoor unit slope angle." },
+        { "problem": "Loud humming or vibrating noise from outdoor unit", "solution": "Installing anti-vibration rubber pads, tightening motor mounting brackets, and balancing the fan blade." },
+        { "problem": "AC turns off automatically after 5-10 minutes", "solution": "Testing thermal overload protector (TOP), cleaning choked condenser coil, and checking line voltage." }
+      ]
+    },
+    {
+      "slug": "ac-installation-and-uninstallation-services.html",
+      "category": "Residential Appliances",
+      "name": "AC Installation & Uninstallation",
+      "shortTitle": "AC Installation & Relocation",
+      "summary": "Safe wall bracket mounting, copper piping & gas locking.",
+      "catalogSummary": "Safe, precision wall mounting, vacuum piping, electrical wiring, and relocation of split and inverter ACs.",
+      "heroDescription": "Professional, zero-vibration AC installation and safe uninstallation services across Pune & PCMC. We ensure heavy-duty wall bracket mounting, precision copper tube flaring, vacuum leak checks, and safe gas pump-down.",
+      "issues": [
+        "New split / window AC installation",
+        "AC relocation & uninstallation",
+        "Copper pipe extension & insulation",
+        "Outdoor unit heavy bracket mounting",
+        "Pre-installation site inspection"
+      ],
+      "subServices": [
+        { "title": "Complete Split AC Installation", "desc": "Indoor backplate leveling, 3-inch core wall hole drilling, outdoor bracket fixing, copper piping insulation, and vacuuming." },
+        { "title": "Safe AC Uninstallation (Gas Locking)", "desc": "Locking existing refrigerant gas inside the outdoor compressor using service valves so not a single gram of gas is lost." },
+        { "title": "Heavy-Duty Outdoor Stand Mounting", "desc": "Installation of anti-rust powder-coated heavy steel brackets with high-tensile anchor bolts and rubber vibration dampers." },
+        { "title": "Pure Copper Piping & Insulation", "desc": "Installing seamless high-grade 100% copper suction and discharge pipes wrapped in elastomeric nitrile rubber foam tubing." },
+        { "title": "Deep Vacuum Leak Testing", "desc": "Double-stage vacuum pump testing down to 500 microns to remove all moisture and atmospheric air before releasing gas." },
+        { "title": "Electrical Cable & MCB Connection", "desc": "Wiring fire-retardant multi-strand cables, fixing 16A industrial plugs, and testing circuit load stability." }
+      ],
+      "troubleshooting": [
+        { "problem": "New AC not cooling because of improper flaring or gas leakage", "solution": "We perform professional eccentric cone flaring and tighten with calibrated torque wrenches to prevent micro-leaks." },
+        { "problem": "Excessive vibration and humming noise transferring to bedroom walls", "solution": "Installing heavy-gauge anti-vibration rubber isolator pads under each of the 4 outdoor compressor mounting feet." },
+        { "problem": "Water overflowing inside due to faulty indoor slope", "solution": "Re-leveling the indoor mounting plate with a digital spirit level to ensure smooth gravity drainage." },
+        { "problem": "Old AC uninstalled poorly with all refrigerant gas released into the air", "solution": "Our technicians always perform chemical manifold gas lock-in before disconnecting any flare nuts." }
+      ]
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Rahul Sharma",
+      "location": "Pune, Maharashtra",
+      "quote": "Excellent service! My AC broke down in the middle of summer. KK Multi Services sent a technician the same day, and it was fixed in an hour. Very professional."
+    },
+    {
+      "name": "Priya Desai",
+      "location": "Hinjewadi, Pune",
+      "quote": "Their pricing is very transparent. No hidden charges for spare parts. The technician explained the issue with my washing machine clearly before fixing it."
+    },
+    {
+      "name": "Vikram Singh",
+      "location": "Balewadi, Pune",
+      "quote": "I run a small restaurant and my commercial fridge stopped working. These guys understood the urgency and repaired it immediately. Highly recommend them for businesses!"
+    }
+  ],
+  "amcCmc": {
+    "overview": "We undertake AMC (Annual Maintenance Contract) and CMC (Comprehensive Maintenance Contract) services for Air Conditioners (AC), Refrigerators (Fridge), Washing Machines, Microwave Ovens, Electric Geysers, Water Heaters, and Water Purifiers (Aquaguard) for all major brands across Pune, Maharashtra.",
+    "amc": "AMC refers to Annual Maintenance Contract. Under an AMC, clients avail scheduled routine health check-ups (3 to 4 visits/year) including deep pressure wet-jet pump cleaning, condenser and coil inspection, thermostat check, and piping safety.",
+    "cmc": "CMC refers to Comprehensive Maintenance Contract. A CMC provides 360° total protection covering all scheduled services, unlimited complaint resolutions, plus complete coverage for spare parts, electric parts, and compressor replacement."
+  },
+  "serviceAreas": {
+    "Balewadi & West Pune": [
+      { "area": "Balewadi High Street (BHS)", "details": "Main commercial & lifestyle strip, cafes, retail, luxury high-rises and corporate hubs" },
+      { "area": "Balewadi Stadium Area", "details": "Shree Shiv Chhatrapati Sports Complex & Mahalunge road connections" },
+      { "area": "Balewadi Gaon", "details": "Central village, old settlement, and main local market area" },
+      { "area": "Patil Nagar & Laxman Nagar", "details": "High-density residential societies, family apartments & gated societies" },
+      { "area": "MITCON / Balewadi Phata", "details": "Entry junction from Baner Road / Mumbai-Bengaluru Highway corridor" },
+      { "area": "Cummins India & IRIS High Street Corridor", "details": "Heavenly Homes, Balewadi road, Cummins India campus, IRIS High Street" },
+      { "area": "Moze College & Datta Mandir Road", "details": "Educational & residential pocket, Datta Mandir, student & family societies" },
+      { "area": "Samarth Colony & Ganraj Chowk", "details": "Premium residential neighborhood & internal avenues towards Baner" },
+      { "area": "Balewadi–Wakad Bridge Belt", "details": "Connects Balewadi directly to PCMC (Wakad) across the Mula River" },
+      { "area": "Amar Tech Park & Orchid Hotel Zone", "details": "Corporate tech parks, Orchid Hotel corridor along the Pune-Bangalore bypass" },
+      { "area": "Ram Nagar & Dasra Chowk", "details": "Internal residential networks connecting Balewadi to Baner" },
+      { "area": "Kapil Malhar Area", "details": "Established residential societies border and green residential belts" },
+      { "area": "Sutarwadi", "details": "Connecting pocket between Balewadi, Pashan, and the Highway" },
+      { "area": "Baner", "details": "Baner Road, Pan Card Club Road, Veerbhadra Nagar, Pallod Farms, Baner Pashan Link Road (BPLR), Prabhat Nagar" },
+      { "area": "Aundh", "details": "Parihar Chowk, ITI Road, DP Road, Sindh Society, National Society, Bremen Chowk, Sanewadi" },
+      { "area": "Pashan", "details": "Pashan Lake, Sus Road, Abhimanshree Society, Pashan Gaon, NDA Road (North end)" },
+      { "area": "Sus & Mahalunge", "details": "Sus Gaon, Sus-Hinjawadi Link Road, Nande, Chande, Godrej Hillside area" },
+      { "area": "Bavdhan", "details": "Bavdhan Khurd, Bavdhan Budruk, Chandani Chowk, Bhunde Vasti, Ram Nadi area" }
+    ],
+    "PCMC (Pimpri-Chinchwad)": [
+      { "area": "Wakad", "details": "Datta Mandir, Kaspate Vasti, Bhumkar Chowk, Shankar Kalat Nagar, Mankar Chowk, Wakad Gaon" },
+      { "area": "Pimple Saudagar", "details": "Kunai Icon Road, Roseland Residency, Govind Garden, PK Chowk, Rahatani Link Road" },
+      { "area": "Pimple Nilakh", "details": "Vishal Nagar, Kranti Nagar, Jagtap Dairy Chowk, Rakshak Society" },
+      { "area": "Pimple Gurav", "details": "Kate Puram, Sudarshan Nagar, Jawalkar Nagar, Srushti Chowk" },
+      { "area": "Thergaon", "details": "Dange Chowk, 16 Number, Pawar Nagar, Belthika Nagar" },
+      { "area": "Tathawade", "details": "JSPM College road, Mumbai Highway, Jeevan Nagar, Ashok Nagar" },
+      { "area": "Punawale", "details": "Koyte Vasti, Malwadi, Kate Wasti, 18 Latitude area" },
+      { "area": "Ravet", "details": "Shinde Vasti, Kiwale-Ravet BRTS corridor, Basket Bridge, Bhadavale Vasti, Mukai Chowk" },
+      { "area": "Kiwale & Mamurdi", "details": "Expressway entry points, Symbiosis Skills University area" },
+      { "area": "Pimpri", "details": "Pimpri Camp, Deluxe Chowk, Morwadi, Finolex Chowk, Sai Chowk, Shagun Chowk, Pimpri Waghere, Kharalwadi" },
+      { "area": "Chinchwad", "details": "Chinchwad Gaon, Chinchwad Station, Chaphekar Chowk, Elpro Mall area, Darshan Hall area, Thermax Chowk" },
+      { "area": "Akurdi", "details": "Akurdi Railway Station, Khandoba Mal, D.Y. Patil College area, Ganganagar, Pradhikaran Sector 29" },
+      { "area": "Nigdi & Pradhikaran", "details": "Sectors 24 to 28, Bhakti-Shakti Chowk, Appu Ghar, Yamuna Nagar, Rupee Nagar, Ota Scheme" },
+      { "area": "Kalewadi", "details": "Kalewadi Phata, Vijayanagar, Jyotiba Garden, Nadhe Nagar" },
+      { "area": "Rahatani", "details": "Shivar Garden, Nakhate Vasti, Kalewadi Link Road" },
+      { "area": "Sangvi (Old & New)", "details": "Old Sangvi, New Sangvi, Dapodi-Sangvi Bridge area, Shitole Nagar" },
+      { "area": "Bhosari", "details": "Bhosari Gaon, MIDC, Landewadi, Dighi Road, Shantinagar, Indrayani Nagar, Gavali Matha, Nehrunagar" },
+      { "area": "Moshi", "details": "Spine Road, Moshi Toll Plaza, International Exhibition Centre (PIECC), Borhadewadi, Dudulgaon, Gandharva Nagari" },
+      { "area": "Chikhali", "details": "Kudalwadi, Jadhavwadi, Patilnagar, Moi, Nighoje auto cluster borders" },
+      { "area": "Talawade", "details": "Talawade IT Park (Capgemini, Fujitsu), Triveninagar" },
+      { "area": "Charholi Budruk, Dighi & Bopkhel", "details": "Alandi Road corridor, Wadmukhwadi, Chovisawadi, Magazine Chowk" },
+      { "area": "Dapodi, Kasarwadi & Phugewadi", "details": "Old Pune-Mumbai Highway belt, Kundan Nagar, Nashik Phata" }
+    ],
+    "Central & South Pune": [
+      { "area": "Kothrud", "details": "Paud Road, Karve Road, MIT College, Mayur Colony, Vanaz, Ideal Colony, Dahanukar Colony, Bhusari Colony, Mahatma Society, Rambaug Colony, Gandhi Bhavan" },
+      { "area": "Karve Nagar & Warje", "details": "Warje Malwadi, Kakade City, Cummins College, Dahanukar Circle, Rajaram Bridge area" },
+      { "area": "Shivane, Uttamnagar & Kopare", "details": "NDA approach road extensions, Canal Road residential clusters" },
+      { "area": "Erandwane & Law College Road", "details": "Film Institute (FTII), Nal Stop, Bhandarkar Road, Mehendale Garage" },
+      { "area": "Shivajinagar", "details": "FC Road, JM Road, SPPU (Pune University), Model Colony, BMCC Road, Senapati Bapat Road (SB Road), Wakdewadi, Patil Estate" },
+      { "area": "Deccan Gymkhana & Prabhat Road", "details": "Kamala Nehru Park, PYC Hindu Gymkhana, Bhandarkar Road" },
+      { "area": "Historic Peths (Old Pune Core)", "details": "Sadashiv Peth, Narayan Peth, Shaniwar Peth, Kasba Peth, Budhwar Peth, Shukrawar Peth, Raviwar Peth, Somwar Peth, Mangalwar Peth, Rasta Peth, Bhavani Peth, Nana Peth, Ganj Peth, Ghorpade Peth" },
+      { "area": "Swargate & Parvati", "details": "Parvati Darshan, Parvati Paytha, Saras Baug, Mukund Nagar, Maharshi Nagar" },
+      { "area": "Pune Cantonment (Camp)", "details": "MG Road, East Street, SGS Mall, Pune Railway Station area, Sassoon, Race Course" },
+      { "area": "Khadki (Kirkee) Cantonment", "details": "Khadki Bazar, Range Hills, Ammunition Factory area, Mula Road" },
+      { "area": "Bund Garden & Boat Club Road", "details": "Premium central corporate & residential riverfront, Bund Garden Road" },
+      { "area": "Bibwewadi & Market Yard", "details": "Gangadham, Salisbury Park, Vidyapeeth Marg, Chintamani Nagar" },
+      { "area": "Dhankawadi, Sahakar Nagar & Padmavati", "details": "Taljai Hills, Vasant Baug, Balaji Nagar" },
+      { "area": "Katraj & Ambegaon", "details": "Katraj Snake Park, Bharati Vidyapeeth, Ambegaon Budruk, Ambegaon Khurd, Sukhsagar Nagar, Gokul Nagar, Mangdewadi" },
+      { "area": "Sinhagad Road Belt", "details": "Vadgaon Budruk, Anand Nagar, Manik Baug, Dhayari, Narhe, Nanded City, Khadakwasla, Kirkatwadi, DSK Vishwa, Abhiruchi Mall" }
+    ],
+    "East Pune & IT Corridors": [
+      { "area": "Viman Nagar", "details": "Phoenix Marketcity area, Dutta Mandir Chowk, Symbiosis Campus road, Rohan Mithila" },
+      { "area": "Kalyani Nagar", "details": "East Avenue, Central Avenue, Jogger's Park, Gold Adlabs area, Ramwadi" },
+      { "area": "Koregaon Park (KP)", "details": "North Main Road, South Main Road, Osho Ashram, Lane 1 to Lane 8, Pingale Vasti" },
+      { "area": "Kharadi", "details": "EON Free Zone, World Trade Center, Radisson Blu, Thite Vasti, Rakshak Nagar, Grant Road, Zensar IT Tower" },
+      { "area": "Wadgaon Sheri & Chandan Nagar", "details": "Brahma Suncity, Anand Park, Somnath Nagar" },
+      { "area": "Yerawada & Shastrinagar", "details": "Business Bay, Commerzone IT Park, Gunjan Chowk, Tarnaka" },
+      { "area": "Dhanori & Lohgaon", "details": "Pune International Airport vicinity, Porwal Road, Lohegaon Gaon, Kalwad Wasti, Viman Nagar extension" },
+      { "area": "Mundhwa & Keshav Nagar", "details": "Pingale Vasti, Magarpatta North gate, Manjari Road starts here" },
+      { "area": "Wagholi", "details": "Nagar Road, Baif Road, Ivy Estate, Ubale Nagar, Bakori Road" },
+      { "area": "Vishrantwadi & Tingre Nagar", "details": "Alandi Road, Kalas, Dighi border, Tingre Nagar Airport Road" },
+      { "area": "Hadapsar", "details": "Magarpatta City, Amanora Park Town, Gadital, Vaiduwadi, Sadesatara Nali, Sasane Nagar, Kale Padal, Ramtekdi" },
+      { "area": "Wanowrie & Fatima Nagar", "details": "Command Hospital area, Kedari Nagar, Sacred Heart Town, SRPF Camp" },
+      { "area": "Kondhwa", "details": "Kondhwa Khurd, Kondhwa Budruk, Lullanagar, Salunke Vihar, NIBM Road, Kamela, Jyoti Restaurant Chowk" },
+      { "area": "Undri, Mohammedwadi & Pisoli", "details": "Delhi Public School area, Corinthians Club, Nyati County" },
+      { "area": "Fursungi & Uruli Devachi", "details": "SP Infocity (IT Park), Bhekrai Nagar, Saswad Road junction" },
+      { "area": "Handewadi & Yewalewadi", "details": "Emerging south-eastern residential hubs, Kondhwa-Saswad link" }
+    ],
+    "Hinjawadi & Industrial MIDC Belts": [
+      { "area": "Hinjawadi Phase 1", "details": "Shivaji Chowk, Wipro Circle, Quadron IT Park, Rajiv Gandhi Infotech Park" },
+      { "area": "Hinjawadi Phase 2", "details": "Infosys Circle, Wipro Phase 2, Embassy TechZone campus" },
+      { "area": "Hinjawadi Phase 3", "details": "Megapolis Circle, TCS, Tech Mahindra, Blue Ridge, Megapolis township" },
+      { "area": "Marunji", "details": "Direct connection to Hinjawadi Phase 2/3, Life Republic area" },
+      { "area": "Maan & Mulshi Highway", "details": "Maan village, Blue Ridge township, Megapolis approach" },
+      { "area": "Pirangut & Bhugaon", "details": "Lavasa Link Road, Manas Lake, Paud Road extensions" },
+      { "area": "Lavale", "details": "Symbiosis International University Main Campus corridor" },
+      { "area": "Gahunje & Shirgaon", "details": "MCA International Cricket Stadium, Somatne Phata bypass" },
+      { "area": "Chakan & Khed (North Auto Hub)", "details": "Chakan MIDC Phase 1 & 2, Mahalunge Ingle, Khed, Talegaon Chowk" },
+      { "area": "Talegaon Dabhade & Urse", "details": "General Motors / Urse industrial corridor, Old Pune-Mumbai Highway" },
+      { "area": "Alandi & Dehu", "details": "Sant Tukaram Nagar, Indrayani River pilgrimage & residential zones" },
+      { "area": "Shikrapur & Ranjangaon (East Industrial)", "details": "Ranjangaon MIDC (LG, Whirlpool, Fiat), Sanaswadi, Uruli Kanchan" },
+      { "area": "Khandala MIDC & Khed Shivapur", "details": "Pune-Satara Highway corridor" }
+    ]
+  }
+}
