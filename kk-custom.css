@@ -1,0 +1,182 @@
+/* KK Multi Services Pune - Custom Template Enhancements */
+.header-style img {
+    max-height: 70px;
+    width: auto;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    background-color: #121266;
+}
+.mobile-nav .res-log img {
+    max-height: 48px;
+    width: auto;
+}
+.footer-style-one .logo img {
+    max-height: 54px;
+    width: auto;
+    margin-bottom: 16px;
+}
+.portfolio-page-img-data img {
+    height: 290px;
+    object-fit: cover;
+}
+.blog-style-two .digital-marketing img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+.blog-style-two.blog-three .digital-marketing img {
+    height: 380px;
+    object-fit: cover;
+}
+.zoom-slider-img figure img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+.kk-badge-pill {
+    display: inline-block;
+    background: #0d6efd;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 30px;
+    letter-spacing: 0.5px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+.kk-hero-overlay {
+    position: relative;
+}
+.kk-hero-overlay::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(12, 16, 24, 0.82) 0%, rgba(12, 16, 24, 0.52) 60%, rgba(12, 16, 24, 0.28) 100%);
+    z-index: 1;
+}
+.kk-hero-overlay .container {
+    position: relative;
+    z-index: 2;
+}
+.kk-card {
+    background: #ffffff;
+    border: 1px solid #ececec;
+    border-radius: 10px;
+    padding: 26px;
+    height: 100%;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.05);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.kk-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+}
+.kk-card h4, .kk-card h3 {
+    color: #1b1b1b;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.kk-check-list {
+    margin: 14px 0 0;
+    padding: 0;
+    list-style: none;
+}
+.kk-check-list li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #444;
+    line-height: 1.5;
+}
+.kk-check-list li::before {
+    content: "\f00c";
+    font-family: "Font Awesome 6 Free", "FontAwesome";
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 2px;
+    color: #0d6efd;
+    font-size: 13px;
+}
+.kk-btn-primary {
+    display: inline-block;
+    background: #0d6efd;
+    color: #fff !important;
+    padding: 12px 24px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    transition: background 0.2s ease;
+    border: none;
+}
+.kk-btn-primary:hover {
+    background: #0d6efd ;
+    color: #fff !important;
+}
+.kk-btn-outline {
+    display: inline-block;
+    border: 2px solid #0d6efd;
+    color: #0d6efd !important;
+    padding: 10px 53px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 15px;
+    background: #fff;
+    transition: all 0.2s ease;
+}
+.kk-btn-outline:hover {
+    background: #0d6efd;
+    color: #fff !important;
+}
+.kk-testimonial-card {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 28px;
+    border-top: 4px solid #0d6efd;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    height: 100%;
+}
+.kk-area-filter {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+.kk-area-tab {
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #222;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 14px;
+}
+.kk-area-tab.active, .kk-area-tab:hover {
+    background: #0d6efd;
+    color: #fff;
+    border-color: #0d6efd;
+}
+.kk-step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #0d6efd;
+    color: #fff;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+.kk-cta-banner {
+    background: linear-gradient(135deg, #00a395 0%, #260068 100%);
+    border-radius: 12px;
+    padding: 40px 32px;
+    color: #fff;
+}
+.kk-cta-banner h2, .kk-cta-banner h3, .kk-cta-banner p {
+    color: #fff;
+}
